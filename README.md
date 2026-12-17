@@ -4,8 +4,6 @@
 
 A compact smart weather station built around a Raspberry Pi. A DHT22 sensor measures temperature and humidity, a camera module captures the sky conditions, and a Python program processes the readings and displays them to the user, making local climate conditions easy to monitor.
 
-> **Before publishing:** search this file for `TODO` and fill in or delete every item.
-
 ---
 
 ## Overview
@@ -14,7 +12,7 @@ The goal of the project was to build a small, low-cost environmental monitoring 
 
 - Reads **temperature** and **humidity** from a DHT22 sensor.
 - Captures images of the sky with a **camera module** to help analyze weather conditions such as fog.
-- Processes the data in **Python** and presents it through a simple user interface on the Raspberry Pi display.
+- Processes the data in **Python** and presents it to the user through a simple interface.
 
 The sensor and camera are connected directly to the Raspberry Pi, which reads and processes the data and sends it over the local Wi-Fi network to a computer, where it is displayed to the user.
 
@@ -42,15 +40,12 @@ The sensor and camera are connected directly to the Raspberry Pi, which reads an
 5. The program sends the data over the local Wi-Fi network (the Raspberry Pi and the computer are on the same network) to the computer.
 6. The computer displays the values (and the image) to the user in a clear visual form on the screen.
 
-TODO: name the exact method used to send the data (for example, sockets, MQTT, or a small web server).
-
 If the sensor does not return a valid reading, the program waits and tries again.
 
 ## Software
 
 - Raspberry Pi OS, with Python 3 (developed in the Thonny IDE)
 - Tkinter for the user interface
-- TODO: list the exact libraries used (for example, the DHT sensor library and Pillow if you used it to draw the readings on the image)
 
 ## Photos
 
@@ -67,21 +62,6 @@ This was a four-member team project, and I led the technical implementation end 
 - Set up and configured the Raspberry Pi system.
 - Wrote the Python software that reads the sensor, processes the values, sends them over the network, and displays them to the user.
 - Tested the prototype and troubleshot hardware, system, and connectivity issues.
-- TODO: add 1–2 specific details you remember (for example, how often the sensor is read, what the interface shows, what you did when readings failed).
-
-## Results
-
-- TODO: add a screenshot of the interface, a sample reading, or a short description of what the final prototype did when you demonstrated it.
-
-## Repository structure
-
-```
-ain-al-baia-iot-system/
-├── README.md
-├── images/          # photos of the hardware and prototype
-├── src/             # TODO: add the Python code here
-└── docs/            # TODO: optional: project proposal / final report (PDF)
-```
 
 ## Ideas for future work
 
